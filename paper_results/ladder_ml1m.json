@@ -1,0 +1,762 @@
+[
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3269217992382434,
+    "overlap": 0.5309000015258789
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.18223687676294342,
+    "overlap": 0.5289000272750854
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.18848746840941766,
+    "overlap": 0.5260999798774719
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.12242278919312477,
+    "overlap": 0.5242999792098999
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.3159469874958682,
+    "overlap": 0.5217000246047974
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.32805588452370416,
+    "overlap": 0.5155999660491943
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.3311816829399959,
+    "overlap": 0.5184999704360962
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.1942947177300004,
+    "overlap": 0.5283000469207764
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.20445752857140298,
+    "overlap": 0.527400016784668
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.09040083679542255,
+    "overlap": 0.528700053691864
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.3480509863896541,
+    "overlap": 0.5199999809265137
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.2784175738977231,
+    "overlap": 0.5177000164985657
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.36197430862378854,
+    "overlap": 0.5234000086784363
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.22516710898751457,
+    "overlap": 0.5275999903678894
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.2372155490150188,
+    "overlap": 0.5297000408172607
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.11130596699923068,
+    "overlap": 0.531000018119812
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.2538962428010169,
+    "overlap": 0.5307999849319458
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.2615091684651242,
+    "overlap": 0.5245999693870544
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.22893968282702798,
+    "overlap": 0.5299999713897705
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3321771074055953,
+    "overlap": 0.5214999914169312
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.14794564825998274,
+    "overlap": 0.5242000222206116
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.12216357973778547,
+    "overlap": 0.5274999737739563
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.03592403461085125,
+    "overlap": 0.5151999592781067
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.3535474987693391,
+    "overlap": 0.5267999768257141
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.32598148753274586,
+    "overlap": 0.5299999713897705
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.3294850404479988,
+    "overlap": 0.5246999859809875
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.17584174096950778,
+    "overlap": 0.5280999541282654
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.1510158214672611,
+    "overlap": 0.527899980545044
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.0025343125503644037,
+    "overlap": 0.5171999931335449
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.3421861960566402,
+    "overlap": 0.5216999650001526
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.3381467412321369,
+    "overlap": 0.5183999538421631
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.32059212606715487,
+    "overlap": 0.5212000012397766
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.23185477162852763,
+    "overlap": 0.5249999761581421
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.2004804505562025,
+    "overlap": 0.5223000645637512
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.049551625644235875,
+    "overlap": 0.527400016784668
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.27872668916109294,
+    "overlap": 0.5284000039100647
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.3077249346653323,
+    "overlap": 0.527199923992157
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.2934882212330969,
+    "overlap": 0.5242999792098999
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3702438623549478,
+    "overlap": 0.5224000215530396
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.19338070891890835,
+    "overlap": 0.5235000252723694
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.17475300154714862,
+    "overlap": 0.5220000147819519
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.16398490310917357,
+    "overlap": 0.5277000069618225
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.3279757309129082,
+    "overlap": 0.5149000287055969
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.31976803867535614,
+    "overlap": 0.5205000042915344
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.31539199615405666,
+    "overlap": 0.5179000496864319
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.2095670581531055,
+    "overlap": 0.5217000246047974
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.23387535639440366,
+    "overlap": 0.522599995136261
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.1417426363783092,
+    "overlap": 0.5257999897003174
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.38127695006828966,
+    "overlap": 0.515500009059906
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.41974893751219206,
+    "overlap": 0.5189000368118286
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.40062572599876134,
+    "overlap": 0.5161999464035034
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.24804900690204545,
+    "overlap": 0.5242999792098999
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.2652466122153394,
+    "overlap": 0.5232999920845032
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.11597264537249741,
+    "overlap": 0.527999997138977
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.38764869616190545,
+    "overlap": 0.524399995803833
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.4086846010520468,
+    "overlap": 0.5270999670028687
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.40362381068328773,
+    "overlap": 0.5208000540733337
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3334142806451744,
+    "overlap": 0.5255999565124512
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.13907015283874902,
+    "overlap": 0.5191999673843384
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.12048759951394922,
+    "overlap": 0.5165999531745911
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.03788366121185016,
+    "overlap": 0.5224000215530396
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.19976054996278247,
+    "overlap": 0.5156999826431274
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.2483112260436997,
+    "overlap": 0.5184999704360962
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.2531347962994794,
+    "overlap": 0.5143000483512878
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.18970567843346353,
+    "overlap": 0.5243000388145447
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.15801835228952427,
+    "overlap": 0.5246999859809875
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.02155798954180843,
+    "overlap": 0.5255999565124512
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.3374796236769704,
+    "overlap": 0.5235999822616577
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.32662443683492337,
+    "overlap": 0.5245999693870544
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.3508277265321293,
+    "overlap": 0.5176000595092773
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.16041145960242814,
+    "overlap": 0.5375999808311462
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.16835024560444745,
+    "overlap": 0.5288000702857971
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.020795167768559608,
+    "overlap": 0.5242999792098999
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.3401240475103826,
+    "overlap": 0.5267000198364258
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.3236554357317269,
+    "overlap": 0.5302000045776367
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.352020705767149,
+    "overlap": 0.5338000059127808
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3916634906081827,
+    "overlap": 0.5215999484062195
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.26637743594585506,
+    "overlap": 0.5246999859809875
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.24755847324594338,
+    "overlap": 0.5208000540733337
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.1550539007454721,
+    "overlap": 0.5189000368118286
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.3107082158784689,
+    "overlap": 0.5135999917984009
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.3547306386299256,
+    "overlap": 0.5105000138282776
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.3409309111560091,
+    "overlap": 0.511900007724762
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.3574852165325256,
+    "overlap": 0.5133000016212463
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.35884462738638645,
+    "overlap": 0.5189999938011169
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.2355424783399208,
+    "overlap": 0.5180000066757202
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.3767932161589658,
+    "overlap": 0.5157999992370605
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.3869799009504093,
+    "overlap": 0.5160999894142151
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.43891598839651,
+    "overlap": 0.5193999409675598
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.3208332724467597,
+    "overlap": 0.5196999311447144
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.33213242467126375,
+    "overlap": 0.523099958896637
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.2535028034338189,
+    "overlap": 0.5164000391960144
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.4066527714644663,
+    "overlap": 0.5249000191688538
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.4135466826500927,
+    "overlap": 0.5187000036239624
+  },
+  {
+    "dataset": "ml1m",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.37041975382750686,
+    "overlap": 0.5194000005722046
+  }
+]

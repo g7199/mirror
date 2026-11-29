@@ -1,0 +1,1162 @@
+[
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3656216803522661,
+    "overlap": 0.34599998593330383
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.4073891954544903,
+    "overlap": 0.35110002756118774
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.2816413620193803,
+    "overlap": 0.1892000138759613
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.5829601322244128,
+    "overlap": 0.3138999938964844
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.567084034186647,
+    "overlap": 0.26100000739097595
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.028969968239051958,
+    "overlap": 0.09890000522136688
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.15336361423668188,
+    "overlap": 0.08229999989271164
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.13579347515507056,
+    "overlap": 0.3493000268936157
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.3898817985362206,
+    "overlap": 0.3540000021457672
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.2758627203573313,
+    "overlap": 0.172200009226799
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.4993522391461265,
+    "overlap": 0.328000009059906
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.5307099699980433,
+    "overlap": 0.2767000198364258
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.15043484419126607,
+    "overlap": 0.1145000085234642
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.15679747207195993,
+    "overlap": 0.12759999930858612
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.1708725894126964,
+    "overlap": 0.35089999437332153
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.32174604709665977,
+    "overlap": 0.35670000314712524
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.255315811913275,
+    "overlap": 0.17239999771118164
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.588539510480912,
+    "overlap": 0.3197000026702881
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.5638254319924504,
+    "overlap": 0.2832000255584717
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.2889132805614003,
+    "overlap": 0.23409999907016754
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.2819668513984652,
+    "overlap": 0.21090000867843628
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.14945426802374429,
+    "overlap": 0.35010001063346863
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.006053859981420939,
+    "overlap": 0.417900025844574
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.27298660763130767,
+    "overlap": 0.16820001602172852
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.5841744993153177,
+    "overlap": 0.32590001821517944
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.5786089261747989,
+    "overlap": 0.2865999639034271
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.04444011385192159,
+    "overlap": 0.3588000237941742
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.014711471890371475,
+    "overlap": 0.35499998927116394
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.06376435526872493,
+    "overlap": 0.3580000102519989
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.38484809512088325,
+    "overlap": 0.3422999978065491
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.34046286065127707,
+    "overlap": 0.3357999920845032
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.11310407286439672,
+    "overlap": 0.1607000082731247
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.5039398689413267,
+    "overlap": 0.2971000075340271
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.4770430178052987,
+    "overlap": 0.24529999494552612
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.11618657506617841,
+    "overlap": 0.12440000474452972
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.3216331169230834,
+    "overlap": 0.11840000748634338
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.07358609420363854,
+    "overlap": 0.34040001034736633
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.3461578458067913,
+    "overlap": 0.33899998664855957
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.14134003608730938,
+    "overlap": 0.1550000011920929
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.49708513590724274,
+    "overlap": 0.3222000002861023
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.4762510379761594,
+    "overlap": 0.27300000190734863
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.2807839724441824,
+    "overlap": 0.12600000202655792
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.19006169823100105,
+    "overlap": 0.13109999895095825
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.03540078029488125,
+    "overlap": 0.3347000181674957
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.24404879454317263,
+    "overlap": 0.3384000360965729
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.150571752046731,
+    "overlap": 0.15320001542568207
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.4201325022416239,
+    "overlap": 0.32210004329681396
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.46327657056881505,
+    "overlap": 0.2794000208377838
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.36392993589161626,
+    "overlap": 0.18140000104904175
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.3265728522646083,
+    "overlap": 0.19040000438690186
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.0029494055233010297,
+    "overlap": 0.33810001611709595
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.021594486898351195,
+    "overlap": 0.35120001435279846
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.1129650677985291,
+    "overlap": 0.1509999930858612
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.4933595882813275,
+    "overlap": 0.3269999921321869
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.4814969456498845,
+    "overlap": 0.2742000222206116
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.0719535235737287,
+    "overlap": 0.3529999852180481
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.07775282357003954,
+    "overlap": 0.35249999165534973
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.10238604100780019,
+    "overlap": 0.34560003876686096
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.22872647964949216,
+    "overlap": 0.344400018453598
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.223376194735875,
+    "overlap": 0.33660000562667847
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.3064537901849693,
+    "overlap": 0.15129998326301575
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.3788609426079833,
+    "overlap": 0.29860004782676697
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.39849047568308277,
+    "overlap": 0.2483999878168106
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.14390877805825597,
+    "overlap": 0.09380000084638596
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.07457458333993394,
+    "overlap": 0.10000000149011612
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.07851566594509118,
+    "overlap": 0.3509000241756439
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.2260051992148418,
+    "overlap": 0.33799999952316284
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.2536981221093705,
+    "overlap": 0.1582999974489212
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.2527622700667475,
+    "overlap": 0.32760000228881836
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.3605416970175578,
+    "overlap": 0.27320000529289246
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.2892157864898707,
+    "overlap": 0.13700000941753387
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.23604079112423615,
+    "overlap": 0.13539999723434448
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.0561646514370685,
+    "overlap": 0.350600004196167
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.21881905997844364,
+    "overlap": 0.33590003848075867
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.2701436991636753,
+    "overlap": 0.14060001075267792
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.422797229449572,
+    "overlap": 0.33149999380111694
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.4013296877010782,
+    "overlap": 0.28040000796318054
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.3314402108893806,
+    "overlap": 0.21720001101493835
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.456457372786649,
+    "overlap": 0.2143000066280365
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.027322341857479948,
+    "overlap": 0.34700000286102295
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.13204589661099875,
+    "overlap": 0.3417999744415283
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.3472755844263872,
+    "overlap": 0.14980001747608185
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.4282934211971455,
+    "overlap": 0.3255000114440918
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.4141720724528093,
+    "overlap": 0.28759998083114624
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.08707017898029112,
+    "overlap": 0.34620001912117004
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.07148630395206912,
+    "overlap": 0.35280001163482666
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.017028341035813965,
+    "overlap": 0.3527999818325043
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.27853403707580804,
+    "overlap": 0.335999995470047
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.33888857563128116,
+    "overlap": 0.33799999952316284
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.22325626870957016,
+    "overlap": 0.16380000114440918
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.4048735819292184,
+    "overlap": 0.30250000953674316
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.39484700438189607,
+    "overlap": 0.25519999861717224
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.20116868297583357,
+    "overlap": 0.09200000017881393
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.04649381394469354,
+    "overlap": 0.11879999935626984
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.020694515718324036,
+    "overlap": 0.34290003776550293
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.3260942717872193,
+    "overlap": 0.33740001916885376
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.21855559155832371,
+    "overlap": 0.16129998862743378
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.4292232483215727,
+    "overlap": 0.30879998207092285
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.41256049341879986,
+    "overlap": 0.27149999141693115
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.2032365754502805,
+    "overlap": 0.13960000872612
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.0530553024540652,
+    "overlap": 0.11670000851154327
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.026009305717642817,
+    "overlap": 0.3409000337123871
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.31880306867873187,
+    "overlap": 0.3370000123977661
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.20619342845845667,
+    "overlap": 0.16039998829364777
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.35261322337780115,
+    "overlap": 0.32260003685951233
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.39757340771741373,
+    "overlap": 0.28949999809265137
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.3212150793037345,
+    "overlap": 0.16519999504089355
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.34639945653707216,
+    "overlap": 0.1696000099182129
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.034390263199700455,
+    "overlap": 0.34170001745224
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.056318164828731976,
+    "overlap": 0.3507999777793884
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.23142120185475834,
+    "overlap": 0.1535000056028366
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.4323802249857554,
+    "overlap": 0.32100000977516174
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.4126998653966035,
+    "overlap": 0.27790001034736633
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.04631557194118002,
+    "overlap": 0.3483000099658966
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.007042255702493505,
+    "overlap": 0.34610000252723694
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.05243757626284057,
+    "overlap": 0.34950000047683716
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.20890663027925088,
+    "overlap": 0.3353000283241272
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.2592579789539665,
+    "overlap": 0.3343999981880188
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.440071108107269,
+    "overlap": 0.171300008893013
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.31632544480211106,
+    "overlap": 0.2997000217437744
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.32083088879250854,
+    "overlap": 0.2540000081062317
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.10579823446709202,
+    "overlap": 0.13030000030994415
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.20905250721194812,
+    "overlap": 0.1202000081539154
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.07824972365803856,
+    "overlap": 0.3402000069618225
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.1668210807917791,
+    "overlap": 0.3394000232219696
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.3487824848441655,
+    "overlap": 0.1672000139951706
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.3025762142534276,
+    "overlap": 0.3179999887943268
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.31103290376897197,
+    "overlap": 0.2649000287055969
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.328635701411677,
+    "overlap": 0.12700000405311584
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.39375349282492134,
+    "overlap": 0.1516999900341034
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.09754410935999525,
+    "overlap": 0.34379997849464417
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.16520510795912258,
+    "overlap": 0.3334999978542328
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.30905116925986653,
+    "overlap": 0.1640000194311142
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.3594936118301045,
+    "overlap": 0.32199999690055847
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.32594325351515835,
+    "overlap": 0.2775000035762787
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.5350049713670236,
+    "overlap": 0.18970000743865967
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.5255700783980125,
+    "overlap": 0.18050000071525574
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.14685885416712996,
+    "overlap": 0.3385999798774719
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.016949455018104742,
+    "overlap": 0.34790003299713135
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.3677946532454872,
+    "overlap": 0.1613999903202057
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.3335041023692573,
+    "overlap": 0.3227999806404114
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.32971703750650294,
+    "overlap": 0.2700999677181244
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.054037583540200496,
+    "overlap": 0.34290003776550293
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.04511658564125359,
+    "overlap": 0.34610000252723694
+  },
+  {
+    "dataset": "goodreads_comics",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.050870664192337156,
+    "overlap": 0.3443000316619873
+  }
+]

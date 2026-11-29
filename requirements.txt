@@ -2,3 +2,5 @@ numpy>=1.21
 torch>=1.12
 scikit-learn>=1.0
 scipy>=1.7
+matplotlib>=3.5
+pandas>=1.3

@@ -1,0 +1,234 @@
+[
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.21805556912128482,
+    "overlap": 0.3759188950061798
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.16960727310500567,
+    "overlap": 0.38174906373023987
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.20823715652018493,
+    "overlap": 0.27528518438339233
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.2759341372000261,
+    "overlap": 0.1479087620973587
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.3204438883312003,
+    "overlap": 0.1557668000459671
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.1743639539099202,
+    "overlap": 0.3472750186920166
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.13596803578165462,
+    "overlap": 0.35019010305404663
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.08158553623526443,
+    "overlap": 0.37617236375808716
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.19058487590583856,
+    "overlap": 0.37870725989341736
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.22689758101987656,
+    "overlap": 0.2467680722475052
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.271824776999116,
+    "overlap": 0.25652727484703064
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.3015040455236453,
+    "overlap": 0.21571610867977142
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.15227267117888166,
+    "overlap": 0.3441064655780792
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.22399502554773543,
+    "overlap": 0.34879595041275024
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.04174539337991928,
+    "overlap": 0.3776932954788208
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.22625479475718444,
+    "overlap": 0.388086199760437
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.13669613033226413,
+    "overlap": 0.24866922199726105
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.27450545650362257,
+    "overlap": 0.28263625502586365
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.3001876088921319,
+    "overlap": 0.2539924085140228
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.37015079089132685,
+    "overlap": 0.36539921164512634
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.32884766824644485,
+    "overlap": 0.3646388053894043
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.012553428552983525,
+    "overlap": 0.3837769627571106
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.008511377232426065,
+    "overlap": 0.4264892339706421
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.07151764758646362,
+    "overlap": 0.23346009850502014
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.3138030743364902,
+    "overlap": 0.2949303090572357
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.317932320569643,
+    "overlap": 0.27515843510627747
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.12283289798468405,
+    "overlap": 0.38846641778945923
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.1158547588632109,
+    "overlap": 0.38314324617385864
+  },
+  {
+    "dataset": "ciao",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.10453980533422086,
+    "overlap": 0.3868187665939331
+  }
+]

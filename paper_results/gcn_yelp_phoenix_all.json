@@ -1,0 +1,1162 @@
+[
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3992907851934433,
+    "overlap": 0.778563380241394
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.40380117297172546,
+    "overlap": 0.7826074957847595
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.35996073484420776,
+    "overlap": 0.7669401168823242
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.029713153839111328,
+    "overlap": 0.5308541059494019
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.0014362931251525879,
+    "overlap": 0.495333731174469
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.16919651627540588,
+    "overlap": 0.36357471346855164
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.23048236966133118,
+    "overlap": 0.04725679010152817
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.13103723526000977,
+    "overlap": 0.710661768913269
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.4005334824323654,
+    "overlap": 0.7971154451370239
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.3598472476005554,
+    "overlap": 0.767251193523407
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.03480261564254761,
+    "overlap": 0.5328620076179504
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.01948755979537964,
+    "overlap": 0.48738691210746765
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2815763056278229,
+    "overlap": 0.5313348770141602
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.21165674924850464,
+    "overlap": 0.0480203703045845
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.023705899715423584,
+    "overlap": 0.781391441822052
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.35373052954673767,
+    "overlap": 0.8042987585067749
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.36024823784828186,
+    "overlap": 0.7664593458175659
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.038838863372802734,
+    "overlap": 0.5272625088691711
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.026088297367095947,
+    "overlap": 0.48438918590545654
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.1940327286720276,
+    "overlap": 0.7098416686058044
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.202691912651062,
+    "overlap": 0.08218325674533844
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.17253971099853516,
+    "overlap": 0.8018948435783386
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.001294255256652832,
+    "overlap": 0.9197681546211243
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.3598831444978714,
+    "overlap": 0.7664593458175659
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.045292019844055176,
+    "overlap": 0.530203640460968
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.03509986400604248,
+    "overlap": 0.4839932322502136
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.20376574993133545,
+    "overlap": 0.7760747671127319
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.04095959663391113,
+    "overlap": 0.8060521483421326
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.003425896167755127,
+    "overlap": 0.7973417043685913
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3645781874656677,
+    "overlap": 0.7739536166191101
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.3696202486753464,
+    "overlap": 0.783173143863678
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.3304138630628586,
+    "overlap": 0.7599830627441406
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.05594843626022339,
+    "overlap": 0.528365433216095
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.019602417945861816,
+    "overlap": 0.4964084029197693
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.12827929854393005,
+    "overlap": 0.3723699152469635
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.18941593170166016,
+    "overlap": 0.0465780608355999
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.17040395736694336,
+    "overlap": 0.7068156003952026
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.3617464154958725,
+    "overlap": 0.7820702195167542
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.33024290204048157,
+    "overlap": 0.7593891620635986
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.05851823091506958,
+    "overlap": 0.5282523036003113
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.03697723150253296,
+    "overlap": 0.48713237047195435
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.23979654908180237,
+    "overlap": 0.5351810455322266
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.1742747724056244,
+    "overlap": 0.048161767423152924
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.07061904668807983,
+    "overlap": 0.7762160897254944
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.33152012526988983,
+    "overlap": 0.8025169968605042
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.3304292857646942,
+    "overlap": 0.7598134279251099
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.06440746784210205,
+    "overlap": 0.5227658748626709
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.05053234100341797,
+    "overlap": 0.4796380400657654
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.1844974160194397,
+    "overlap": 0.7030826210975647
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.16219758987426758,
+    "overlap": 0.08283372223377228
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.11958730220794678,
+    "overlap": 0.7943722009658813
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.02338355779647827,
+    "overlap": 0.803167462348938
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.330512210726738,
+    "overlap": 0.7598416805267334
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.06928306818008423,
+    "overlap": 0.5309955477714539
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.060676634311676025,
+    "overlap": 0.48317310214042664
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.1987779438495636,
+    "overlap": 0.7654978036880493
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.009173691272735596,
+    "overlap": 0.7999435067176819
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.01486825942993164,
+    "overlap": 0.7984163165092468
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.5050750821828842,
+    "overlap": 0.7701923251152039
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.507498636841774,
+    "overlap": 0.7832862138748169
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.46581660211086273,
+    "overlap": 0.7554581761360168
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.07881301641464233,
+    "overlap": 0.5398755669593811
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.10822165012359619,
+    "overlap": 0.49960413575172424
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.273135244846344,
+    "overlap": 0.36801472306251526
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.33950501680374146,
+    "overlap": 0.048274893313646317
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.07068455219268799,
+    "overlap": 0.7076075077056885
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.5041052550077438,
+    "overlap": 0.7936369180679321
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.46599967777729034,
+    "overlap": 0.7546663284301758
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.06980949640274048,
+    "overlap": 0.538885772228241
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.09615278244018555,
+    "overlap": 0.4962104558944702
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.3833695352077484,
+    "overlap": 0.5208144783973694
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.31781914830207825,
+    "overlap": 0.048076923936605453
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.03756052255630493,
+    "overlap": 0.7776866555213928
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.4622143507003784,
+    "overlap": 0.7999435067176819
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.46605992317199707,
+    "overlap": 0.7542421221733093
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.06668800115585327,
+    "overlap": 0.5313065648078918
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.08193570375442505,
+    "overlap": 0.4875565767288208
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2764599919319153,
+    "overlap": 0.6954469084739685
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.3100479245185852,
+    "overlap": 0.07859162986278534
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.20064997673034668,
+    "overlap": 0.793099582195282
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.009785830974578857,
+    "overlap": 0.8083145618438721
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.46615999937057495,
+    "overlap": 0.7529978156089783
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.05623936653137207,
+    "overlap": 0.5239819288253784
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.06791728734970093,
+    "overlap": 0.48667988181114197
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2998315691947937,
+    "overlap": 0.7565328478813171
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.019232451915740967,
+    "overlap": 0.7986143231391907
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.0008001923561096191,
+    "overlap": 0.7980769872665405
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.3901192396879196,
+    "overlap": 0.7744626998901367
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.383449524641037,
+    "overlap": 0.7839933037757874
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.3603155165910721,
+    "overlap": 0.7831448912620544
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.0110245943069458,
+    "overlap": 0.544881284236908
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.01579803228378296,
+    "overlap": 0.502573549747467
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.1424957513809204,
+    "overlap": 0.378987580537796
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.19921422004699707,
+    "overlap": 0.04759615287184715
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.1632920503616333,
+    "overlap": 0.710661768913269
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.3793886750936508,
+    "overlap": 0.7929015755653381
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.3603203594684601,
+    "overlap": 0.7831448912620544
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.014846563339233398,
+    "overlap": 0.544937789440155
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.010900735855102539,
+    "overlap": 0.4982183575630188
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2520946264266968,
+    "overlap": 0.5298359990119934
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.18205994367599487,
+    "overlap": 0.04821832850575447
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.030484497547149658,
+    "overlap": 0.7813631296157837
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.3182611018419266,
+    "overlap": 0.7929298281669617
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.3598603159189224,
+    "overlap": 0.7824943661689758
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.010923802852630615,
+    "overlap": 0.5444287657737732
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.014725744724273682,
+    "overlap": 0.49660634994506836
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2354850471019745,
+    "overlap": 0.7339367270469666
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.17168158292770386,
+    "overlap": 0.08014707267284393
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.13026553392410278,
+    "overlap": 0.7987274527549744
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.002068936824798584,
+    "overlap": 0.8092195391654968
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.3600979596376419,
+    "overlap": 0.7824378609657288
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.024758100509643555,
+    "overlap": 0.5356900691986084
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.015023589134216309,
+    "overlap": 0.49502265453338623
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2523554563522339,
+    "overlap": 0.7891969084739685
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.028392434120178223,
+    "overlap": 0.8028280138969421
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.013892948627471924,
+    "overlap": 0.8066459894180298
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.39955534040927887,
+    "overlap": 0.7722851634025574
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.4030694365501404,
+    "overlap": 0.7781674265861511
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.3665921688079834,
+    "overlap": 0.7674773931503296
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.014941990375518799,
+    "overlap": 0.5650736093521118
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.013520598411560059,
+    "overlap": 0.5156108736991882
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.15996858477592468,
+    "overlap": 0.3638857901096344
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.2185167372226715,
+    "overlap": 0.047709282487630844
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.145197331905365,
+    "overlap": 0.6901583671569824
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.38770636916160583,
+    "overlap": 0.7902998328208923
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.36719346046447754,
+    "overlap": 0.7686935067176819
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.02835160493850708,
+    "overlap": 0.5517817139625549
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.011886894702911377,
+    "overlap": 0.5046663284301758
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2702442407608032,
+    "overlap": 0.5236991047859192
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.19709748029708862,
+    "overlap": 0.04799208417534828
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.0022992491722106934,
+    "overlap": 0.7730770111083984
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.3422379195690155,
+    "overlap": 0.7925622463226318
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.3666572570800781,
+    "overlap": 0.7701641321182251
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.034417927265167236,
+    "overlap": 0.55376136302948
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.02941608428955078,
+    "overlap": 0.4974830746650696
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.23011121153831482,
+    "overlap": 0.7277432084083557
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.18473589420318604,
+    "overlap": 0.0839366540312767
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.18569403886795044,
+    "overlap": 0.80376136302948
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.004976630210876465,
+    "overlap": 0.8079186081886292
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.3670470863580704,
+    "overlap": 0.767703652381897
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.03927713632583618,
+    "overlap": 0.5362839698791504
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.03380697965621948,
+    "overlap": 0.4918835163116455
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.26287850737571716,
+    "overlap": 0.7811369299888611
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.011336445808410645,
+    "overlap": 0.7971437573432922
+  },
+  {
+    "dataset": "yelp_phoenix",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.01028287410736084,
+    "overlap": 0.7974265813827515
+  }
+]

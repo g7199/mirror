@@ -17,7 +17,7 @@ SHORT = {"ml100k": "ML-100K", "ml1m": "ML-1M", "ciao": "CiaoDVD", "yelp_phoenix"
          "goodreads_comics": "Goodrds", "amazon_vg23": "Amz-VG",
          "amazon_instr": "Amz-Ins", "amazon_office": "Amz-Off"}
 ORDER = ["poisoned", "retrain-partial", "NegGrad+", "SSD", "Potion", "signed-HT", "MIRROR"]
-R = os.path.join(os.path.dirname(os.path.abspath(__file__)), "results")
+R = os.path.join(os.path.dirname(os.path.abspath(__file__)), os.environ.get("RES", "results"))
 
 
 def _load(*patterns):

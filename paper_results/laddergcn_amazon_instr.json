@@ -1,0 +1,762 @@
+[
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.4136675074696541,
+    "overlap": 0.7254666686058044
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.25091591477394104,
+    "overlap": 0.6566863059997559
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.24613869190216064,
+    "overlap": 0.6554078459739685
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.21253329515457153,
+    "overlap": 0.532063364982605
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.2649403214454651,
+    "overlap": 0.6657888293266296
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.2604922354221344,
+    "overlap": 0.6651239991188049
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.1393522322177887,
+    "overlap": 0.6204807758331299
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.053098469972610474,
+    "overlap": 0.6221171617507935
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.041729122400283813,
+    "overlap": 0.619918167591095
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.05521279573440552,
+    "overlap": 0.7213245034217834
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.11414751410484314,
+    "overlap": 0.6493224501609802
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.10375979542732239,
+    "overlap": 0.6467399597167969
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.1871218979358673,
+    "overlap": 0.739529550075531
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.251298725605011,
+    "overlap": 0.7333163022994995
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.2547306418418884,
+    "overlap": 0.7337509393692017
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.21584922075271606,
+    "overlap": 0.7357965111732483
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.2802608907222748,
+    "overlap": 0.739529550075531
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.28310106694698334,
+    "overlap": 0.7398363351821899
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.26899030804634094,
+    "overlap": 0.7377652525901794
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.44806336611509323,
+    "overlap": 0.7255433797836304
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.2863486707210541,
+    "overlap": 0.6589107513427734
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.2810569107532501,
+    "overlap": 0.6578879952430725
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.17810428142547607,
+    "overlap": 0.5878803730010986
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.3012673556804657,
+    "overlap": 0.6656098365783691
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.2961672842502594,
+    "overlap": 0.6644847989082336
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.19135412573814392,
+    "overlap": 0.6268218159675598
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.08651211857795715,
+    "overlap": 0.6189465522766113
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.07404401898384094,
+    "overlap": 0.61708003282547
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.009647369384765625,
+    "overlap": 0.720199465751648
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.137417733669281,
+    "overlap": 0.644336462020874
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.12612321972846985,
+    "overlap": 0.6419074535369873
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.2952527105808258,
+    "overlap": 0.7338021397590637
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.2689150869846344,
+    "overlap": 0.7339811325073242
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.2726116180419922,
+    "overlap": 0.734083354473114
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.14501118659973145,
+    "overlap": 0.7377908825874329
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.33605536818504333,
+    "overlap": 0.7407568693161011
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.33753539621829987,
+    "overlap": 0.7407568693161011
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.24783825874328613,
+    "overlap": 0.740705668926239
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.4581777974963188,
+    "overlap": 0.7275121808052063
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.2803623378276825,
+    "overlap": 0.6585528254508972
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.27566227316856384,
+    "overlap": 0.6574022173881531
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.17710727453231812,
+    "overlap": 0.5458961725234985
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.2923029661178589,
+    "overlap": 0.6670672297477722
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.2878530025482178,
+    "overlap": 0.6665302515029907
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.20396116375923157,
+    "overlap": 0.6273587346076965
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.08919966220855713,
+    "overlap": 0.6218869686126709
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.07827752828598022,
+    "overlap": 0.619458019733429
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.019637584686279297,
+    "overlap": 0.7240859270095825
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.13322371244430542,
+    "overlap": 0.645052433013916
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.12163805961608887,
+    "overlap": 0.6431092023849487
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.17207536101341248,
+    "overlap": 0.7381999492645264
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.25711265206336975,
+    "overlap": 0.7346459031105042
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.26112017035484314,
+    "overlap": 0.735157310962677
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.2070760428905487,
+    "overlap": 0.7386346459388733
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.31208232045173645,
+    "overlap": 0.7435182332992554
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.31462645530700684,
+    "overlap": 0.7435950040817261
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.2785862982273102,
+    "overlap": 0.7405523657798767
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.235208198428154,
+    "overlap": 0.7229353785514832
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.10213647782802582,
+    "overlap": 0.6583227515220642
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.09783786535263062,
+    "overlap": 0.6571721434593201
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.3599170446395874,
+    "overlap": 0.5708770751953125
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.13503190875053406,
+    "overlap": 0.6729736924171448
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.1325002759695053,
+    "overlap": 0.672743558883667
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.03733247518539429,
+    "overlap": 0.6310150623321533
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.07443392276763916,
+    "overlap": 0.6086934208869934
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.0859423577785492,
+    "overlap": 0.6068780422210693
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.10865458846092224,
+    "overlap": 0.7219125032424927
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.05509874224662781,
+    "overlap": 0.6592687964439392
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.04973140358924866,
+    "overlap": 0.6575044989585876
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.1002814918756485,
+    "overlap": 0.735975444316864
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.11061908304691315,
+    "overlap": 0.7295576333999634
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.11273838579654694,
+    "overlap": 0.7298133373260498
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.09094074368476868,
+    "overlap": 0.7358220815658569
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.13771070539951324,
+    "overlap": 0.7390181422233582
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.1396629363298416,
+    "overlap": 0.7392482757568359
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.1311728060245514,
+    "overlap": 0.7383789420127869
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.18980951607227325,
+    "overlap": 0.7238557934761047
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "reflection",
+    "dc": 0.06888489425182343,
+    "overlap": 0.6566351652145386
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ shrinkage",
+    "dc": 0.06558734178543091,
+    "overlap": 0.6555612087249756
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ iteration",
+    "dc": 0.39888373017311096,
+    "overlap": 0.5913066267967224
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "reflection (free)",
+    "dc": 0.08065986633300781,
+    "overlap": 0.6662235260009766
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ shrinkage (free)",
+    "dc": 0.07771584391593933,
+    "overlap": 0.6655075550079346
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "+ iteration (free)",
+    "dc": 0.006850600242614746,
+    "overlap": 0.6256712079048157
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "reflection",
+    "dc": 0.06467917561531067,
+    "overlap": 0.6180005073547363
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ shrinkage",
+    "dc": 0.0748690664768219,
+    "overlap": 0.6157249212265015
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ iteration",
+    "dc": 0.045141324400901794,
+    "overlap": 0.7254155278205872
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "reflection (free)",
+    "dc": 0.01629921793937683,
+    "overlap": 0.6494502425193787
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ shrinkage (free)",
+    "dc": 0.02497723698616028,
+    "overlap": 0.646586537361145
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "+ iteration (free)",
+    "dc": 0.07207596302032471,
+    "overlap": 0.7332396507263184
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "reflection",
+    "dc": 0.09311918914318085,
+    "overlap": 0.7313219904899597
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ shrinkage",
+    "dc": 0.09460960328578949,
+    "overlap": 0.7315520644187927
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ iteration",
+    "dc": 0.08208659291267395,
+    "overlap": 0.7392483353614807
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "reflection (free)",
+    "dc": 0.09781822562217712,
+    "overlap": 0.7363845705986023
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ shrinkage (free)",
+    "dc": 0.0995473712682724,
+    "overlap": 0.7365124225616455
+  },
+  {
+    "dataset": "amazon_instr",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "+ iteration (free)",
+    "dc": 0.08614383637905121,
+    "overlap": 0.7402710318565369
+  }
+]

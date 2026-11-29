@@ -1,0 +1,1162 @@
+[
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.14792555570602417,
+    "overlap": 0.6503787040710449
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.14325673878192902,
+    "overlap": 0.669753909111023
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.12522296607494354,
+    "overlap": 0.6255916953086853
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.14236775040626526,
+    "overlap": 0.46487852931022644
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.13394469022750854,
+    "overlap": 0.4567687213420868
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.23733389377593994,
+    "overlap": 0.2535973787307739
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.05607980489730835,
+    "overlap": 0.07899969071149826
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.13416334986686707,
+    "overlap": 0.5423793196678162
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.14460709691047668,
+    "overlap": 0.6810035109519958
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.12595656514167786,
+    "overlap": 0.6268539428710938
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.14149028062820435,
+    "overlap": 0.4610445201396942
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.1348043978214264,
+    "overlap": 0.45230361819267273
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2317177653312683,
+    "overlap": 0.31344276666641235
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.11658415198326111,
+    "overlap": 0.08351215720176697
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.30783504247665405,
+    "overlap": 0.5105238556861877
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.1310080736875534,
+    "overlap": 0.7026033997535706
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.1264047622680664,
+    "overlap": 0.6254655122756958
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.14509734511375427,
+    "overlap": 0.4597192108631134
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.1448688805103302,
+    "overlap": 0.4490217864513397
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.040329039096832275,
+    "overlap": 0.5544020533561707
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.06627616286277771,
+    "overlap": 0.12103187292814255
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.2674497365951538,
+    "overlap": 0.6282896995544434
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.005477726459503174,
+    "overlap": 0.7690281271934509
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.12582851946353912,
+    "overlap": 0.6269013285636902
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.15173757076263428,
+    "overlap": 0.45539605617523193
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.1479068100452423,
+    "overlap": 0.4473809003829956
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.06835049390792847,
+    "overlap": 0.6342695355415344
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.001677870750427246,
+    "overlap": 0.7111549377441406
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.0227353572845459,
+    "overlap": 0.7095141410827637
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.46204257011413574,
+    "overlap": 0.6520354151725769
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.4528382867574692,
+    "overlap": 0.6679078936576843
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.4318905472755432,
+    "overlap": 0.6255601048469543
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.10607635974884033,
+    "overlap": 0.46123385429382324
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.12618988752365112,
+    "overlap": 0.45241406559944153
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.1002550721168518,
+    "overlap": 0.263111412525177
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.2769870162010193,
+    "overlap": 0.07579679042100906
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.010495185852050781,
+    "overlap": 0.5081256031990051
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.44728676974773407,
+    "overlap": 0.6874408721923828
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.4319377839565277,
+    "overlap": 0.6256548166275024
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.0931246280670166,
+    "overlap": 0.4562007486820221
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.1081230640411377,
+    "overlap": 0.4462606906890869
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.10310035943984985,
+    "overlap": 0.31543073058128357
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.19922283291816711,
+    "overlap": 0.07841590791940689
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.08617019653320312,
+    "overlap": 0.4910855293273926
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.4185396730899811,
+    "overlap": 0.7054119110107422
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.4321579486131668,
+    "overlap": 0.6255285739898682
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.09042775630950928,
+    "overlap": 0.4549858272075653
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.105063796043396,
+    "overlap": 0.44542446732521057
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.28842201828956604,
+    "overlap": 0.5496371388435364
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.22822663187980652,
+    "overlap": 0.1181129738688469
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.02159053087234497,
+    "overlap": 0.6260334849357605
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.004130005836486816,
+    "overlap": 0.7104922533035278
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.4319661259651184,
+    "overlap": 0.6247239112854004
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.08782082796096802,
+    "overlap": 0.45162510871887207
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.10073715448379517,
+    "overlap": 0.44271063804626465
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.30367371439933777,
+    "overlap": 0.6203534603118896
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.015855610370635986,
+    "overlap": 0.712148904800415
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 1,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.01317530870437622,
+    "overlap": 0.711896538734436
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.4454222470521927,
+    "overlap": 0.6478068828582764
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.4387941360473633,
+    "overlap": 0.6721521615982056
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.4101696014404297,
+    "overlap": 0.6195487976074219
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.10996943712234497,
+    "overlap": 0.4685705602169037
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.1259050965309143,
+    "overlap": 0.4622593820095062
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.08204162120819092,
+    "overlap": 0.26637741923332214
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.2663683593273163,
+    "overlap": 0.07914169132709503
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.03480404615402222,
+    "overlap": 0.5296307802200317
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.4243912398815155,
+    "overlap": 0.6881666779518127
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.41008807718753815,
+    "overlap": 0.6199589967727661
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.136151522397995,
+    "overlap": 0.46849167346954346
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.11554574966430664,
+    "overlap": 0.4557431936264038
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.08599317073822021,
+    "overlap": 0.31664565205574036
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.18833252787590027,
+    "overlap": 0.0803881362080574
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.09776604175567627,
+    "overlap": 0.5063742399215698
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.3919419050216675,
+    "overlap": 0.6934837698936462
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.40971265733242035,
+    "overlap": 0.6200537085533142
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.08722639083862305,
+    "overlap": 0.46211743354797363
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.09660130739212036,
+    "overlap": 0.4533764719963074
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.2595042288303375,
+    "overlap": 0.5577942728996277
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.22763541340827942,
+    "overlap": 0.11702430248260498
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.03158015012741089,
+    "overlap": 0.6226727962493896
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.010855495929718018,
+    "overlap": 0.7115020751953125
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.41002488136291504,
+    "overlap": 0.6199589967727661
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.0853624939918518,
+    "overlap": 0.4630640745162964
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.09881597757339478,
+    "overlap": 0.4522562325000763
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.29380330443382263,
+    "overlap": 0.6257022023200989
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.006777048110961914,
+    "overlap": 0.7162827253341675
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 2,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.013322651386260986,
+    "overlap": 0.7183970212936401
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.18594543635845184,
+    "overlap": 0.6475861072540283
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.18934187293052673,
+    "overlap": 0.6710476875305176
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.15687300264835358,
+    "overlap": 0.62355637550354
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.14512977004051208,
+    "overlap": 0.4642632007598877
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.12401583790779114,
+    "overlap": 0.4545755982398987
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.18544647097587585,
+    "overlap": 0.25
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.0017278194427490234,
+    "overlap": 0.0777374655008316
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.19388452172279358,
+    "overlap": 0.5234932899475098
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.18898771703243256,
+    "overlap": 0.6852476596832275
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.15710142254829407,
+    "overlap": 0.6237930655479431
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.15053609013557434,
+    "overlap": 0.4578416645526886
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.1394106149673462,
+    "overlap": 0.4473809003829956
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.18101677298545837,
+    "overlap": 0.3039287030696869
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.07612922787666321,
+    "overlap": 0.08529504388570786
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.3119222819805145,
+    "overlap": 0.5099874138832092
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.16697810590267181,
+    "overlap": 0.7095614671707153
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.1571517139673233,
+    "overlap": 0.6237930655479431
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.15500882267951965,
+    "overlap": 0.45790472626686096
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.14034977555274963,
+    "overlap": 0.44798049330711365
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.02143654227256775,
+    "overlap": 0.55438631772995
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.026642531156539917,
+    "overlap": 0.1251498907804489
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.2633150517940521,
+    "overlap": 0.6338750720024109
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.00905156135559082,
+    "overlap": 0.7109498381614685
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.15719205141067505,
+    "overlap": 0.6238876581192017
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.15891757607460022,
+    "overlap": 0.4574471712112427
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.14845547080039978,
+    "overlap": 0.4478226900100708
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.07871699333190918,
+    "overlap": 0.6312243938446045
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.018967479467391968,
+    "overlap": 0.7148312330245972
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 3,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.007046014070510864,
+    "overlap": 0.7198643684387207
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.38716883957386017,
+    "overlap": 0.6621331572532654
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.37767887115478516,
+    "overlap": 0.6755759119987488
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.3553939014673233,
+    "overlap": 0.6356894969940186
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.060708314180374146,
+    "overlap": 0.4784948527812958
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.0649929940700531,
+    "overlap": 0.46704012155532837
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "signed-HT (loss only)",
+    "dc": 0.015604138374328613,
+    "overlap": 0.2616914212703705
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "signed-HT",
+    "dc": 0.19389668107032776,
+    "overlap": 0.07969391345977783
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.059372127056121826,
+    "overlap": 0.5162827372550964
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.36127330362796783,
+    "overlap": 0.6919218301773071
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.35613591969013214,
+    "overlap": 0.6352477073669434
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.0477871298789978,
+    "overlap": 0.47544968128204346
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.061483025550842285,
+    "overlap": 0.4668980836868286
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "signed-HT (loss only)",
+    "dc": 0.017058491706848145,
+    "overlap": 0.322578102350235
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "signed-HT",
+    "dc": 0.11597856879234314,
+    "overlap": 0.08013569563627243
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.13969767093658447,
+    "overlap": 0.5048596262931824
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.33978742361068726,
+    "overlap": 0.7125749588012695
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.3565806597471237,
+    "overlap": 0.6351373195648193
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.033874571323394775,
+    "overlap": 0.47388768196105957
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.05144309997558594,
+    "overlap": 0.46333232522010803
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "signed-HT (loss only)",
+    "dc": 0.19940736889839172,
+    "overlap": 0.5618807077407837
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "signed-HT",
+    "dc": 0.16890984773635864,
+    "overlap": 0.11888609826564789
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.08663803339004517,
+    "overlap": 0.6324708461761475
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.0037050247192382812,
+    "overlap": 0.7144683003425598
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.3564086854457855,
+    "overlap": 0.6358315348625183
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.05149263143539429,
+    "overlap": 0.46487852931022644
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.048367321491241455,
+    "overlap": 0.4566740393638611
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "signed-HT (loss only)",
+    "dc": 0.26083770394325256,
+    "overlap": 0.6501262784004211
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "signed-HT",
+    "dc": 0.02962327003479004,
+    "overlap": 0.715572714805603
+  },
+  {
+    "dataset": "amazon_office",
+    "seed": 4,
+    "rho": 1.0,
+    "method": "MIRROR",
+    "dc": 0.020231306552886963,
+    "overlap": 0.7174503803253174
+  }
+]

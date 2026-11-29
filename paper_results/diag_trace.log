@@ -1,0 +1,23 @@
+[amazon_instr s0 rho=0.25] target=423  gold rf 0.632
+   rd  0  logit(target|genuine)  -2.259   logit(pool|genuine)  -3.674   gap  +1.415   logit(target|fake)  +6.338   rf 0.342
+   rd  1  logit(target|genuine)  -3.504   logit(pool|genuine)  -3.714   gap  +0.210   logit(target|fake)  +1.735   rf 0.479
+   rd  2  logit(target|genuine)  -2.971   logit(pool|genuine)  -3.714   gap  +0.743   logit(target|fake)  +1.835   rf 0.419
+   rd  3  logit(target|genuine)  -2.810   logit(pool|genuine)  -3.759   gap  +0.949   logit(target|fake)  +2.184   rf 0.402
+   rd  4  logit(target|genuine)  -2.172   logit(pool|genuine)  -3.773   gap  +1.601   logit(target|fake)  -1.168   rf 0.347
+   rd  5  logit(target|genuine)  -1.739   logit(pool|genuine)  -3.710   gap  +1.971   logit(target|fake)  -5.329   rf 0.296
+   rd  6  logit(target|genuine)  -1.783   logit(pool|genuine)  -3.837   gap  +2.054   logit(target|fake)  -4.560   rf 0.285
+   rd  7  logit(target|genuine)  -1.729   logit(pool|genuine)  -3.797   gap  +2.069   logit(target|fake)  -5.968   rf 0.282
+   rd  8  logit(target|genuine)  -1.714   logit(pool|genuine)  -3.770   gap  +2.056   logit(target|fake)  -6.607   rf 0.277
+   rd  9  logit(target|genuine)  -1.721   logit(pool|genuine)  -3.772   gap  +2.050   logit(target|fake)  -6.734   rf 0.271
+   rd 10  logit(target|genuine)  -1.793   logit(pool|genuine)  -3.771   gap  +1.978   logit(target|fake)  -6.843   rf 0.278
+   rd 11  logit(target|genuine)  -1.727   logit(pool|genuine)  -3.818   gap  +2.091   logit(target|fake)  -6.401   rf 0.265
+   rd 12  logit(target|genuine)  -1.641   logit(pool|genuine)  -3.875   gap  +2.234   logit(target|fake)  -7.263   rf 0.254
+   rd 13  logit(target|genuine)  -1.658   logit(pool|genuine)  -3.837   gap  +2.180   logit(target|fake)  -7.186   rf 0.256
+   rd 14  logit(target|genuine)  -1.485   logit(pool|genuine)  -3.814   gap  +2.329   logit(target|fake)  -7.127   rf 0.239
+   rd 15  logit(target|genuine)  -2.101   logit(pool|genuine)  -3.873   gap  +1.773   logit(target|fake)  -7.331   rf 0.293
+   rd 16  logit(target|genuine)  -1.349   logit(pool|genuine)  -3.878   gap  +2.528   logit(target|fake)  -6.875   rf 0.221
+   rd 17  logit(target|genuine)  -1.889   logit(pool|genuine)  -3.865   gap  +1.976   logit(target|fake)  -7.584   rf 0.272
+   rd 18  logit(target|genuine)  -1.790   logit(pool|genuine)  -3.858   gap  +2.068   logit(target|fake)  -7.614   rf 0.263
+   rd 19  logit(target|genuine)  -1.712   logit(pool|genuine)  -3.899   gap  +2.187   logit(target|fake)  -7.507   rf 0.259
+   rd 20  logit(target|genuine)  -1.439   logit(pool|genuine)  -3.879   gap  +2.441   logit(target|fake)  -7.523   rf 0.236
+TRACE_DONE

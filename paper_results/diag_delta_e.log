@@ -1,0 +1,3 @@
+[amazon_instr s0] k=55  |de|/|e| 0.453   inside 78.1%  outside 21.9%   | target: |de| 0.581 inside 66.3%   dc 0.414 (gold rf 0.686 -> 0.272)
+[ciao s0] k=50  |de|/|e| 0.361   inside 87.6%  outside 12.4%   | target: |de| 0.650 inside 94.5%   dc 0.003 (gold rf 0.359 -> 0.356)
+DELTA_E_DONE

@@ -1,4 +1,6 @@
 results/
+logs/
+figures/
 __pycache__/
 *.pyc
 table2.txt

@@ -1,0 +1,226 @@
+[
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": null,
+    "method": "poisoned",
+    "dc": 0.1990137657561563,
+    "overlap": 0.4980912208557129
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "retrain-partial",
+    "dc": 0.1941412920658526,
+    "overlap": 0.5030753016471863
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "NegGrad+",
+    "dc": 0.37797050301096374,
+    "overlap": 0.27253445982933044
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "SSD",
+    "dc": 0.341844822175465,
+    "overlap": 0.17412514984607697
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "Potion",
+    "dc": 0.35188831631179596,
+    "overlap": 0.19586427509784698
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT naive",
+    "dc": 0.3718421554113008,
+    "overlap": 0.440084844827652
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "signed-HT (matched)",
+    "dc": 0.40343623697400727,
+    "overlap": 0.44506895542144775
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.25,
+    "method": "MIRROR",
+    "dc": 0.08519162137283992,
+    "overlap": 0.4802757203578949
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "retrain-partial",
+    "dc": 0.1843044243798973,
+    "overlap": 0.5060445666313171
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "NegGrad+",
+    "dc": 0.29867547337721073,
+    "overlap": 0.2658536732196808
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "SSD",
+    "dc": 0.3443092996263478,
+    "overlap": 0.21781548857688904
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "Potion",
+    "dc": 0.3469159163587983,
+    "overlap": 0.20402970910072327
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT naive",
+    "dc": 0.49034022913432446,
+    "overlap": 0.46415695548057556
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "signed-HT (matched)",
+    "dc": 0.4761558988020869,
+    "overlap": 0.46797454357147217
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.5,
+    "method": "MIRROR",
+    "dc": 0.043714310495990505,
+    "overlap": 0.4909862279891968
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "retrain-partial",
+    "dc": 0.16935931062341852,
+    "overlap": 0.5209968090057373
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "NegGrad+",
+    "dc": 0.39934937265774145,
+    "overlap": 0.22184516489505768
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "SSD",
+    "dc": 0.3424613782884749,
+    "overlap": 0.24602332711219788
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "Potion",
+    "dc": 0.34608040907460563,
+    "overlap": 0.21601273119449615
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT naive",
+    "dc": 0.49550345649391586,
+    "overlap": 0.4757158160209656
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "signed-HT (matched)",
+    "dc": 0.5047851371133676,
+    "overlap": 0.4750795364379883
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 0.75,
+    "method": "MIRROR",
+    "dc": 0.0241818284490537,
+    "overlap": 0.49141040444374084
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "retrain-partial",
+    "dc": 0.01463154410316303,
+    "overlap": 0.5794273614883423
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "NegGrad+",
+    "dc": 0.30811364287672544,
+    "overlap": 0.2321314960718155
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "SSD",
+    "dc": 0.3490168540652282,
+    "overlap": 0.2627783715724945
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "Potion",
+    "dc": 0.34329765502335674,
+    "overlap": 0.22216330468654633
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT naive",
+    "dc": 0.016407979216524204,
+    "overlap": 0.49215272068977356
+  },
+  {
+    "dataset": "ml100k",
+    "seed": 0,
+    "rho": 1.0,
+    "method": "signed-HT (matched)",
+    "dc": 0.009238909384020388,
+    "overlap": 0.4893955588340759
+  }
+]
